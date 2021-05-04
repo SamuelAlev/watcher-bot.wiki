@@ -2,6 +2,11 @@
 
 Use the [Node.js installer](https://nodejs.org/en/download/current/) to add `node` and `npm` (this may vary depending on the OS and distribution used).
 
+# Install Chrome
+
+Chrome is required by the bot as it is bundled with all the required codec for most video formats.  
+You can download Chrome for Windows and macOS [here](https://www.google.com/chrome/).
+
 # Clone the repository
 
 Clone the Watcher Bot repository using `git` ([Git installer](https://git-scm.com/downloads)).
@@ -17,6 +22,15 @@ $ npm install
 # Set the environment variables
 
 Copy and rename the file `.env.template` to `.env`.  
+
+## Set Chrome binary
+
+Windows (x64): `C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe`   
+Windows (x86): `C:\\Program Files (x86))\\Google\\Chrome\\Application\\chrome.exe`  
+macOS: `/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome`  
+
+You can now set:
+- `CHROME_BIN`: Binary used by Puppeteer
 
 ## Setup a new account on Discord
 
