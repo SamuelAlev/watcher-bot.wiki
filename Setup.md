@@ -52,7 +52,7 @@ To set up a webhook to be used by the bot:
 1. Open "Server Settings" by clicking the server name on the top left
 2. Go to "Integrations"
 3. Click "Create a new webhook"
-4. Enter the name you want the bot to have (default: "Watcher Bot")
+4. Enter the name you want the bot to have
 5. Choose the text channel where the messages from the bot will be posted
 6. Click "Copy Webhook Url"
 
