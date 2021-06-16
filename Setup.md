@@ -28,7 +28,7 @@ $ npm install
 
 ## Assisted
 
-Close your Discord instance (**no** `discord.exe`/`discord` should be running).
+Close your Discord instance (**no** `discord.exe`/`discord` should be running).  
 Run the helper script to set all required env variables.
 ```sh
 $ npm run initialize
