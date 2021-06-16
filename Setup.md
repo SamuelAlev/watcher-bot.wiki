@@ -21,9 +21,24 @@ $ npm install
 
 # Set the environment variables
 
+## Prerequisite
+
+- An unused email address and not blocked (Protonmail, Gmail, etc)
+- A Discord invitation link (https://discord.gg/....)
+
+## Assisted
+
+Close your Discord instance (**no** `discord.exe`/`discord` should be running).
+Run the helper script to set all required env variables.
+```sh
+$ npm run initialize
+```
+
+## Manual
+
 Copy and rename the file `.env.template` to `.env`.  
 
-## Set Chrome binary
+### Set Chrome binary
 
 Windows (x64): `C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe`   
 Windows (x86): `C:\\Program Files (x86))\\Google\\Chrome\\Application\\chrome.exe`  
@@ -32,7 +47,7 @@ macOS: `/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome`
 You can now set:
 - `CHROME_BIN`: Binary used by Puppeteer
 
-## Setup a new account on Discord
+### Setup a new account on Discord
 
 Head to [discord.com/register](https://discord.com/register) and create a new account for Watcher Bot.
 
@@ -42,7 +57,7 @@ You can now set:
 
 > On the first login with the bot, you may need to accept the bot connection email and restart the bot.
 
-## Get the ID from a server or text/voice channel
+### Get the ID from a server or text/voice channel
 
 You first need to enable the developer mode on Discord:
 
@@ -58,7 +73,7 @@ You can now set:
 - `DISCORD_BOT_COMMAND_CHANNEL_ID`: Channel ID where the bot will watch for commands.
 - `DISCORD_VOICE_CHANNEL_ID`: Channel ID where the bot will connect to.
 
-## Create a webhook for your bot
+### Create a webhook for your bot
 
 The webhook is used by the bot to be able to send formatted [Embed message](https://discordjs.guide/popular-topics/embeds.html).  
 To set up a webhook to be used by the bot:
